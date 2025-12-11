@@ -1,0 +1,10 @@
+{
+  "name": "android-gatekeeper",
+  "version": "1.0.0",
+  "description": "Scan Android apps for Google Play Store rejection risks and fix compliance issues. Supports native Kotlin/Java, React Native, Expo, Flutter, Capacitor, Cordova, Unity, and .NET MAUI.",
+  "author": {
+    "name": "Gboyega Ofi",
+    "email": "gboyega.ofi@gmail.com"
+  },
+  "keywords": ["android", "play-store", "google", "compliance", "review", "rejection", "expo", "react-native", "flutter"]
+}
